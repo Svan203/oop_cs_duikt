@@ -1,15 +1,6 @@
 # ===== .NET build =====
-bin/
-obj/
-**/bin/
-**/obj/
 
-# ===== Visual Studio =====
-.vs/
-*.user
-*.suo
-*.userosscache
-*.sln.docstates
+states
 
 # ===== VS Code =====
 .vscode/
